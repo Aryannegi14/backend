@@ -3,7 +3,7 @@ const http = require('http');
 const app = require('./app');
 const connectDB = require('./config/db');
 
-const PORT = process.env.PORT || 4000;
+const PORT = process.env.PORT || 10000;
 
 async function start() {
   try {
